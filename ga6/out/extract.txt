@@ -1,4 +1,5 @@
-1. Opened the chart page from GA6 and read page.html / probe.json.
-2. Parsed the inline <script type="module"> data object for the 12 points.
-3. The chart encodes revenue as bucket * 5000.
-4. Converted each D01-D12 bucket to whole-dollar revenues and wrote report.json.
+Extraction method for the chart page opened from GA6:
+1) Opened the saved page.html and located the inline <script type="module"> block.
+2) Parsed the embedded JSON object const {type,points}=... and read each point's label and bucket.
+3) Converted revenue as bucket * 5000 for every date code D01–D12.
+4) Cross-checked the visible chart and the data structure; no pixel measurement was needed.
