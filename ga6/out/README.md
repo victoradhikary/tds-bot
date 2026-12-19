@@ -1,3 +1,3 @@
-This is the extraction for the chart page opened from GA6.
-The chart data was embedded directly in page.html inside an inline module script.
-I parsed the point labels and bucket values, then computed revenue as bucket × 5000 for all dates.
+This submission is for the chart page opened from GA6.
+The values were extracted directly from the inline script in page.html / net_00_document_questionData.html, not estimated from pixels.
+The chart encodes each revenue as bucket * 5000 for D01–D12.

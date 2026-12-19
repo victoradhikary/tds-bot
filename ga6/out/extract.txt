@@ -1,5 +1,7 @@
 Extraction method for the chart page opened from GA6:
-1) Opened the saved page.html and located the inline <script type="module"> block.
-2) Parsed the embedded JSON object const {type,points}=... and read each point's label and bucket.
-3) Converted revenue as bucket * 5000 for every date code D01–D12.
-4) Cross-checked the visible chart and the data structure; no pixel measurement was needed.
+1) Read page.html/probe.json and locate the inline module script.
+2) Parse the embedded points array.
+3) The chart is a scatter chart; each point stores a bucket integer and the revenue value is bucket * 5000.
+4) Map the visible quarters in order D01–D12 to the bucket values:
+D01 19, D02 12, D03 7, D04 4, D05 16, D06 13, D07 13, D08 8, D09 6, D10 12, D11 11, D12 11.
+5) Multiply each bucket by 5000 to get the exact revenue values.
