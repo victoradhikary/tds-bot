@@ -1,0 +1,4 @@
+1. Opened the chart page from GA6 and read page.html / probe.json.
+2. Parsed the inline <script type="module"> data object for the 12 points.
+3. The chart encodes revenue as bucket * 5000.
+4. Converted each D01-D12 bucket to whole-dollar revenues and wrote report.json.
